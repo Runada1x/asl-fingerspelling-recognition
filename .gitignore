@@ -1,0 +1,38 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+.env
+
+# Data and models (too large for git, regenerate locally)
+data/landmarks/*.npy
+models/*.pkl
+
+# Keep directory structure
+!data/landmarks/.gitkeep
+!models/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Output images
+models/*.png
+
+data/raw/*.zip
+data/raw/asl_alphabet_test/
+
+data/raw/asl_alphabet_test/
